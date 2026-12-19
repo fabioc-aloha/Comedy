@@ -1,0 +1,31 @@
+# Comedy Writing Templates and Techniques
+
+> Free, copy-and-use comedy writing templates and a guide to 20 comedy techniques, from the Comedy repo on GitHub. For people writing jokes, building comedy characters, or preparing a short standup set.
+
+## Templates
+
+- Basic joke template: premise, setup, punchline, alternative punchlines, delivery variations, and a testing log. https://github.com/fabioc-aloha/Comedy/blob/master/templates/joke-templates/basic-joke-template.md
+- Character profile template: identity, core traits, motivation, fear, core contradiction, voice, physical expression, and consistency rules. https://github.com/fabioc-aloha/Comedy/blob/master/templates/character-profiles/character-profile-template.md
+- Example character profile, filled in: https://github.com/fabioc-aloha/Comedy/blob/master/templates/character-profiles/example-character-profile.md
+- 5-minute set template: 45-second opening, three bits of about 70 seconds, 45-second closing, callbacks, backup plans, and a post-performance review. https://github.com/fabioc-aloha/Comedy/blob/master/templates/routine-structures/5-minute-set-template.md
+
+## Techniques
+
+The full guide, with a practice drill for each technique: https://github.com/fabioc-aloha/Comedy/blob/master/TECHNIQUES.md
+
+Writing: premise development, punchline construction, misdirection, rule of three, observational comedy, storytelling structure, callbacks.
+Character and persona: character development, self-deprecation, voice modulation, physical comedy.
+On stage: timing mastery, standup techniques, audience reading, crowd work, improv integration.
+Test and learn: material testing, performance analysis, bomb recovery, comedy writing fundamentals.
+
+## Example
+
+Punta Cana Disaster, a complete 5-minute set built with the set template: https://github.com/fabioc-aloha/Comedy/blob/master/comedy-projects/standup-routines/5-minute-sets/punta-cana-disaster-routine.md
+
+## Key facts
+
+- The templates are plain Markdown and need no setup, account, or software.
+- A 5-minute standup set is roughly 600 to 750 spoken words; plan closer to 600 with pauses and laughter.
+- The rule of three: two list items build a pattern, the third breaks it.
+- A callback reuses an earlier joke's key words later in the set for a bigger laugh.
+- The repo is a personal creative project shared for individual creative use.

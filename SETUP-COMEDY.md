@@ -7,7 +7,7 @@ Transform your development environment into a sophisticated comedy writing cogni
 ### 🧠 Cognitive Architecture Overview
 
 **Primary Focus**: Comedy writing with standup techniques, character development, and humor analysis
-**Memory Distribution**: 20 procedural + 20 episodic memory files for comprehensive comedy mastery
+**Memory Distribution**: 20 procedural + 20 episodic memory files for comprehensive comedy mastery (five have content today: two full instruction files, one partial, and three full prompt workflows; the rest are starters that grow with use)
 **Meta-Cognitive Features**: Humor effectiveness tracking, personality evolution, audience adaptation
 **Learning Mechanisms**: Joke success pattern recognition, timing optimization, character consistency
 
@@ -143,6 +143,8 @@ Transform your development environment into a sophisticated comedy writing cogni
 ```
 
 ## 📁 Comedy Writing Directory Structure
+
+Note: this tree is the full setup blueprint. The live repo carries a subset today (no tools-and-resources/, archives/, meta-learning/, characters/, performance-analysis/, or research/ folders yet); create folders as your material needs them.
 
 ```
 comedy-writing/
@@ -372,7 +374,7 @@ IMPORTANT: This file serves as Global Declarative Memory for comedy writing. Spe
 | audience-adaptation.prompt.md | Customization | Medium | Audience matching |
 
 ### Memory Transfer Protocol Status
-- **Active Files**: 40 specialized memory files (20 procedural + 20 episodic)
+- **Active Files**: 40 memory files (20 procedural + 20 episodic). Five have full content today; the rest are starters that grow with use
 - **Last Consolidation**: July 13, 2025 - Comedy writing cognitive architecture creation
 - **Cognitive Load Status**: Optimized for comedy development and performance
 - **Index Synchronization**: Maintained automatically during comedy sessions

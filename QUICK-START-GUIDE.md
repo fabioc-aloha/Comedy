@@ -31,7 +31,7 @@ Once the optional setup in SETUP-COMEDY.md is done, your comedy writing environm
 
 ### 3. Develop Your First Character (30 minutes)
 - Copy: `templates/character-profiles/character-profile-template.md`
-- Paste to: `comedy-projects/characters/personas/`
+- Paste to a new `comedy-projects/characters/personas/` folder (create it; the repo does not carry it yet)
 - Use the `character-creation.prompt.md` workflow
 - Create a simple character based on someone you know
 
@@ -49,7 +49,7 @@ Once the optional setup in SETUP-COMEDY.md is done, your comedy writing environm
 - **Ctrl+Shift+V**: Side-by-side preview
 
 ### 🧠 Cognitive Architecture
-- **40 Memory Files**: 20 procedural + 20 episodic specialized for comedy
+- **40 Memory Files**: 20 instruction files and 20 prompt files. Five have full content today (2 instruction files, 1 partial instruction file, and 3 prompt workflows); the rest are starters that grow with use
 - **Smart File Associations**: .joke, .routine, .character files work seamlessly
 - **Auto-save**: Never lose a good joke idea again
 - **Integrated Speech**: Practice timing with voice recognition

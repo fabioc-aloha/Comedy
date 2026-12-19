@@ -32,7 +32,7 @@
 
 ---
 
-### BIT 1: HOSPITAL ADVENTURE (90 seconds)
+### BIT 1: HOSPITAL ADVENTURE (70 seconds)
 *Energy: Building, slight panic energy, then relief*
 
 **"So now I'm in a Dominican hospital at midnight, trying to explain in broken Spanish how I broke my rib."**
@@ -57,7 +57,7 @@
 
 ---
 
-### BIT 2: ALL-INCLUSIVE REALITY (90 seconds)
+### BIT 2: ALL-INCLUSIVE REALITY (70 seconds)
 *Energy: Building list energy, getting more animated*
 
 **"But the resort kept advertising 'all-inclusive.' I started making a list of what wasn't included:"**
@@ -83,7 +83,7 @@
 
 ---
 
-### BIT 3: REST OF VACATION (90 seconds)
+### BIT 3: REST OF VACATION (70 seconds)
 *Energy: Peak energy, physical comedy, building to emotional payoff*
 
 **"So I spent the rest of the vacation walking around like I was auditioning for a pirate movie."**
@@ -156,7 +156,7 @@
 - **If time is short**: Cut the 75-year-old comparison
 - **If audience is cold**: Add more physical comedy to injured walk
 - **If killing**: Extend the "all-inclusive" list with more items
-- **Emergency short version**: Opening + All-inclusive bit + Closing = 3 minutes
+- **Emergency short version**: Opening + All-inclusive bit + Closing = about 2 minutes 40 seconds
 
 ---
 

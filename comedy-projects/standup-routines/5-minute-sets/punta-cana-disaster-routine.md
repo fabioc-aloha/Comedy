@@ -32,7 +32,7 @@ And that was just the beginning..."
 
 ### Main Content (3.5 minutes)
 
-#### Bit 1: The Hospital Adventure (90 seconds)
+#### Bit 1: The Hospital Adventure (70 seconds)
 **Setup**: Continuation of the injury story
 **Punchlines**: 4-5 laugh points about Dominican hospital experience
 **Transition**: From physical injury to emotional damage
@@ -52,7 +52,7 @@ The nurse told me I wasn't even the worst case that week. Some guy dislocated hi
 I felt better about myself until she mentioned he was 75."
 ```
 
-#### Bit 2: All-Inclusive Reality Check (90 seconds)
+#### Bit 2: All-Inclusive Reality Check (70 seconds)
 **Setup**: Building the "all-inclusive" callback theme
 **Punchlines**: What else isn't actually included
 **Callback Opportunity**: Continuing the resort theme
@@ -76,7 +76,7 @@ They had 24-hour room service, but no 24-hour therapy for men who can't navigate
 Although the concierge did offer to bubble-wrap the furniture for an additional fee."
 ```
 
-#### Bit 3: The Rest of the Vacation (90 seconds)
+#### Bit 3: The Rest of the Vacation (70 seconds)
 **Setup**: How the injury affected the entire trip
 **Climax Moment**: Biggest laugh should be here
 **Bridge to Closer**: How this leads to relationship insights
@@ -126,9 +126,9 @@ I said, 'Book it. And make sure it's all-inclusive.'
 
 ### Timing Breakdown
 - **Opening**: 45 seconds
-- **Bit 1 (Hospital)**: 90 seconds  
-- **Bit 2 (All-Inclusive)**: 90 seconds
-- **Bit 3 (Rest of Trip)**: 90 seconds
+- **Bit 1 (Hospital)**: 70 seconds  
+- **Bit 2 (All-Inclusive)**: 70 seconds
+- **Bit 3 (Rest of Trip)**: 70 seconds
 - **Closing**: 45 seconds
 - **Total**: 5 minutes
 

@@ -1,9 +1,11 @@
 # 🎭 GitHub Comedy Repository - Live!
 
+*Launch snapshot from July 2025. The stats and counts below are from launch day and have grown since.*
+
 ## 🚀 Repository Successfully Published
 
 Your comedy writing cognitive architecture is now live on GitHub at:
-**https://github.com/fabioc-aloha/Comedy.git**
+**https://github.com/fabioc-aloha/Comedy**
 
 ### ✅ What's Now Available on GitHub:
 
