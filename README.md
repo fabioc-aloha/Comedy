@@ -1,6 +1,10 @@
+![Comedy Writing: Templates and Techniques. Write a joke. Build a character. Land a 5-minute set.](assets/banner-comedy.svg)
+
 # Comedy Writing Templates and Workflows
 
 Free, copy-and-use templates for writing jokes, building a comedy character, and putting together a 5-minute standup set. No setup required: open a template, copy it, and fill in the blanks.
+
+**On the web:** [fabioc-aloha.github.io/Comedy](https://fabioc-aloha.github.io/Comedy/) is this same material as a readable web page: the templates, the 20 techniques, and the finished example set.
 
 If you want more, the repo also includes a finished 5-minute routine, step-by-step workflows, and a set of GitHub Copilot instruction files for comedy writing.
 
@@ -44,6 +48,8 @@ Comedy/
 |   |-- copilot-instructions.md    # Overall guidance for Copilot
 |   |-- instructions/              # Copilot instruction files, one per comedy technique
 |   `-- prompts/                   # Workflows for joke, character, and performance work
+|-- assets/                        # Banner
+|-- docs/                          # The web page (GitHub Pages)
 |-- comedy-projects/
 |   |-- joke-development/premises/ # Joke premises in progress
 |   |-- standup-routines/          # 5-minute sets and works in progress
