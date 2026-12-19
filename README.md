@@ -1,4 +1,4 @@
-![Comedy Writing: Templates and Techniques. Write a joke. Build a character. Land a 5-minute set.](assets/banner-comedy.svg)
+![Comedy Writing: Templates and Techniques. Write a joke. Build a character. Land a 5-minute set.](assets/banner-comedy.jpg)
 
 # Comedy Writing Templates and Workflows
 
