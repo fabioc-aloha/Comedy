@@ -109,6 +109,16 @@ This is a personal creative project that learns from use:
 2. Character changes update the profile, so the persona stays consistent.
 3. Patterns that work get written into the instruction files.
 
+## Analytics
+
+The web page carries the CorreaX Fleet Tracker (site key `comedy`, consent-first). For maintainers, the tag that lives in the page head is:
+
+```html
+<script src="https://tracker.correax.com/client/v1/tracker.js" data-site-key="comedy" data-consent-mode="eu-opt-in"></script>
+```
+
+It is shown here as documentation only; the live copy is in `docs/index.html`, with the consent banner wired by `docs/client/tracker-bootstrap.js`. The full contract is in [TRACKING-AND-DISCOVERY.md](TRACKING-AND-DISCOVERY.md).
+
 ## License
 
 Personal comedy development project, shared for individual creative use. See the templates and examples for what you can copy and adapt for your own writing.
