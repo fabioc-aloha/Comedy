@@ -1,8 +1,20 @@
 # 🎭 Comedy Writing Environment - Quick Start Guide
 
-## ✅ Setup Complete!
+## Start with no setup (2 minutes)
 
-Your comedy writing cognitive architecture is now fully configured and ready for systematic humor development.
+You do not need VS Code, speech recognition, or any configuration to use the templates in this repo.
+
+1. Open a template: [joke](templates/joke-templates/basic-joke-template.md), [character profile](templates/character-profiles/character-profile-template.md), or [5-minute set](templates/routine-structures/5-minute-set-template.md).
+2. Copy its contents into a new file of your own, or download the file.
+3. Fill in the blanks and write. That is the whole workflow.
+
+The full environment setup below is optional. Use it only if you want the VS Code shortcuts, speech practice, and the Copilot instruction and prompt files that come with this repo.
+
+---
+
+## If you did the full setup
+
+Once the optional setup in SETUP-COMEDY.md is done, your comedy writing environment is configured and ready for systematic humor development.
 
 ## 🚀 Immediate Next Steps
 
