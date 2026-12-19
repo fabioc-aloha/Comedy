@@ -126,7 +126,7 @@ git performance-review
 git show HEAD
 
 # Compare versions of a joke/routine
-git diff HEAD~1 HEAD comedy-projects/jokes/my-joke.md
+git diff HEAD~1 HEAD comedy-projects/joke-development/premises/my-joke.md
 ```
 
 ### Backup and Recovery
@@ -135,7 +135,7 @@ git diff HEAD~1 HEAD comedy-projects/jokes/my-joke.md
 git tag backup-$(date +%Y%m%d)
 
 # Recover previous version of material
-git checkout HEAD~1 -- comedy-projects/routines/my-routine.md
+git checkout HEAD~1 -- comedy-projects/standup-routines/5-minute-sets/my-routine.md
 
 # See all versions of a file
 git log --follow -- path/to/joke.md
@@ -187,6 +187,16 @@ git pull origin master
    git checkout master
    git merge performance/$(date +%Y%m%d)-venue-name
    ```
+
+## Setting Up the Aliases
+
+The aliases below are not built into git. Define them once:
+
+```bash
+git config --global alias.comedy-save '!f() { git add . && git commit -m "$1"; }; f'
+git config --global alias.joke-log "log --oneline -20 --grep=joke -i"
+git config --global alias.performance-review "log --oneline -20 --grep=performance -i"
+```
 
 ## Git Aliases Reference
 

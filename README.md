@@ -95,7 +95,7 @@ Performance cycle: create with the templates, test in a safe setting, perform, a
 This repo grew out of a systematic approach to comedy development, built on three layers:
 
 - **Techniques guide** ([TECHNIQUES.md](TECHNIQUES.md)): all 20 techniques in plain language, with a practice drill for each. This is the reader-facing version.
-- **Instruction files** (`.github/instructions/`): one Copilot instruction file per technique, covering standup technique, timing, character development, crowd work, callbacks, misdirection, and more. The timing, character development, and standup files have full content today; the rest are starter placeholders that grow with use.
+- **Instruction files** (`.github/instructions/`): one Copilot instruction file per technique, covering standup technique, timing, character development, crowd work, callbacks, misdirection, and more. Two files (timing and character development) have full content today and one (standup techniques) is a partial draft; the rest are starter placeholders that grow with use.
 - **Prompt workflows** (`.github/prompts/`): step-by-step processes for developing a joke, creating a character, and reviewing a performance.
 - **Tracking habits**: joke success, character consistency, and timing improvement, logged in the templates themselves so progress is visible over time.
 

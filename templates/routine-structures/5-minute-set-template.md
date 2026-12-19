@@ -9,7 +9,7 @@
 
 ## Set Structure
 
-### Opening (30-45 seconds)
+### Opening (45 seconds)
 **Purpose**: Hook audience, establish persona, set energy
 **Material**: [Your opening bit]
 **Key Points**:
@@ -22,10 +22,10 @@ Opening Material:
 [Write your opening here - aim for immediate laugh]
 ```
 
-### Main Content (3-3.5 minutes)
+### Main Content (3.5 minutes)
 **Purpose**: Deliver core material, build momentum
 
-#### Bit 1: [Title] (60-90 seconds)
+#### Bit 1: [Title] (about 70 seconds)
 **Setup**: [Brief description]
 **Punchlines**: [Number of laugh points]
 **Transition**: [How it connects to next bit]
@@ -35,7 +35,7 @@ Bit 1 Material:
 [Full material here]
 ```
 
-#### Bit 2: [Title] (60-90 seconds)
+#### Bit 2: [Title] (about 70 seconds)
 **Setup**: [Brief description]
 **Punchlines**: [Number of laugh points]
 **Callback Opportunity**: [Any references to previous material]
@@ -45,7 +45,7 @@ Bit 2 Material:
 [Full material here]
 ```
 
-#### Bit 3: [Title] (60-90 seconds)
+#### Bit 3: [Title] (about 70 seconds)
 **Setup**: [Brief description]
 **Climax Moment**: [Biggest laugh should be here]
 **Bridge to Closer**: [How this leads to ending]
@@ -55,7 +55,7 @@ Bit 3 Material:
 [Full material here]
 ```
 
-### Closing (30-45 seconds)
+### Closing (45 seconds)
 **Purpose**: End on highest note, leave strong impression
 **Callback Integration**: [Reference to earlier material]
 **Final Punchline**: [Last big laugh]

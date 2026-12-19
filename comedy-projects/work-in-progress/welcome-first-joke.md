@@ -10,7 +10,7 @@
 ### Setup
 **Context**: I just spent 3 hours setting up the perfect comedy writing environment
 **Expectation**: This should make me more productive and creative
-**Word Count**: 15 words
+**Word Count**: 11 words
 
 ```
 Setup: I spent three hours creating the perfect workspace for comedy writing.

@@ -2,7 +2,7 @@
 
 The 20 techniques this repo is built around, in plain language. Each one gets a short explanation, how to use it, and a quick drill. Use this page as a menu: pick the technique your material needs, practice it, then build with the [templates](templates/README.md).
 
-A note on sources: the Copilot instruction files under `.github/instructions/` carry these technique names. Three of them (timing, character development, standup techniques) have full content today; the rest are placeholders. This page is the reader-facing guide, written to stand on its own.
+A note on sources: the Copilot instruction files under `.github/instructions/` carry these technique names. Two of them (timing mastery and character development) have full content today, one (standup techniques) is a partial draft, and the other 17 are placeholders. This page is the reader-facing guide, written to stand on its own.
 
 ## Foundations
 

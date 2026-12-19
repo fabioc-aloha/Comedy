@@ -10,7 +10,7 @@
 ### Setup
 **Context**: First night at expensive all-inclusive resort in Punta Cana, romantic suite setting
 **Expectation**: This should be the perfect romantic getaway moment
-**Word Count**: 22 words (aim to tighten to under 20)
+**Word Count**: 23 words (aim to tighten to under 20)
 
 ```
 Setup: First night in our fancy Punta Cana all-inclusive suite, my wife and I were getting romantic when I tripped over the bed bench.
